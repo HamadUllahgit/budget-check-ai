@@ -1,0 +1,6 @@
+{
+  "header_row": 1,
+  "cost_centre": "Cost Centre",
+  "account": "Account",
+  "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+}

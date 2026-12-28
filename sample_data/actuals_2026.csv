@@ -1,0 +1,181 @@
+month,cost_centre,account,amount
+Jan,CC100,Salaries,41556.06
+Jan,CC100,Software,3426.68
+Jan,CC100,Audit fees,2522.64
+Jan,CC200,Salaries,37025.15
+Jan,CC200,Software,24171.93
+Jan,CC200,Hardware,5951.65
+Jan,CC200,Contractors,12703.91
+Jan,CC300,Salaries,55024.54
+Jan,CC300,Travel,2916.75
+Jan,CC300,Vehicle costs,7470.14
+Jan,CC400,Salaries,45786.99
+Jan,CC400,Telephony,4096.86
+Jan,CC400,Training,1493.21
+Jan,CC500,Materials,28895.78
+Jan,CC500,Contractors,38784.35
+Jan,CC500,Equipment hire,5113.65
+Jan,CC600,Salaries,21160.57
+Jan,CC600,Advertising,4271.75
+Jan,CC600,Events,1205.55
+Jan,CC300,Recruitment,1117.34
+Feb,CC100,Salaries,43200.16
+Feb,CC100,Software,3404.78
+Feb,CC100,Audit fees,2553.77
+Feb,CC200,Salaries,37520.31
+Feb,CC200,Software,23605.17
+Feb,CC200,Hardware,5862.41
+Feb,CC200,Contractors,12900.04
+Feb,CC300,Salaries,56043.22
+Feb,CC300,Travel,2942.53
+Feb,CC300,Vehicle costs,7536.72
+Feb,CC400,Salaries,47391.74
+Feb,CC400,Telephony,4167.84
+Feb,CC400,Training,1504.30
+Feb,CC500,Materials,27596.57
+Feb,CC500,Contractors,38631.50
+Feb,CC500,Equipment hire,5108.26
+Feb,CC600,Salaries,21227.30
+Feb,CC600,Advertising,4141.93
+Feb,CC600,Events,1186.62
+Feb,CC300,Recruitment,1268.45
+Mar,CC100,Salaries,41882.02
+Mar,CC100,Software,3457.95
+Mar,CC100,Audit fees,2544.16
+Mar,CC200,Salaries,38453.71
+Mar,CC200,Software,23749.66
+Mar,CC200,Hardware,6026.79
+Mar,CC200,Contractors,13069.73
+Mar,CC300,Salaries,56237.95
+Mar,CC300,Travel,3041.30
+Mar,CC300,Vehicle costs,7404.57
+Mar,CC400,Salaries,48354.09
+Mar,CC400,Telephony,4103.75
+Mar,CC400,Training,1492.63
+Mar,CC500,Materials,28777.24
+Mar,CC500,Contractors,38851.44
+Mar,CC500,Equipment hire,5196.56
+Mar,CC600,Salaries,20419.40
+Mar,CC600,Advertising,4201.99
+Mar,CC600,Events,1219.05
+Mar,CC300,Recruitment,1258.42
+Apr,CC100,Salaries,42946.20
+Apr,CC100,Software,3460.89
+Apr,CC100,Audit fees,2529.29
+Apr,CC200,Salaries,38215.16
+Apr,CC200,Software,24235.62
+Apr,CC200,Hardware,5984.23
+Apr,CC200,Contractors,13316.19
+Apr,CC300,Salaries,56467.45
+Apr,CC300,Travel,2995.34
+Apr,CC300,Vehicle costs,7573.87
+Apr,CC400,Salaries,45761.09
+Apr,CC400,Telephony,4250.78
+Apr,CC400,Training,1513.24
+Apr,CC500,Materials,29178.46
+Apr,CC500,Contractors,40446.44
+Apr,CC500,Equipment hire,5132.79
+Apr,CC600,Salaries,20856.10
+Apr,CC600,Advertising,4202.10
+Apr,CC600,Events,1165.62
+Apr,CC300,Recruitment,1169.36
+May,CC100,Salaries,41163.48
+May,CC100,Software,3419.59
+May,CC100,Audit fees,2433.84
+May,CC200,Salaries,38611.57
+May,CC200,Software,23583.58
+May,CC200,Hardware,5909.14
+May,CC200,Contractors,12964.61
+May,CC300,Salaries,56225.69
+May,CC300,Travel,2924.50
+May,CC300,Vehicle costs,7477.13
+May,CC400,Salaries,47139.42
+May,CC400,Telephony,4296.61
+May,CC400,Training,1528.74
+May,CC500,Materials,28958.92
+May,CC500,Contractors,39152.46
+May,CC500,Equipment hire,5173.57
+May,CC600,Salaries,20822.05
+May,CC600,Advertising,4255.89
+May,CC600,Events,1232.96
+May,CC300,Recruitment,920.74
+Jun,CC100,Salaries,41184.07
+Jun,CC100,Software,3443.71
+Jun,CC100,Audit fees,2460.00
+Jun,CC200,Salaries,37965.72
+Jun,CC200,Software,24248.98
+Jun,CC200,Hardware,5914.59
+Jun,CC200,Contractors,12661.71
+Jun,CC300,Salaries,54732.52
+Jun,CC300,Travel,2976.47
+Jun,CC300,Vehicle costs,7529.85
+Jun,CC400,Salaries,48277.74
+Jun,CC400,Telephony,4248.00
+Jun,CC400,Training,1501.39
+Jun,CC500,Materials,28539.95
+Jun,CC500,Contractors,40099.50
+Jun,CC500,Equipment hire,5060.85
+Jun,CC600,Salaries,21503.41
+Jun,CC600,Advertising,4229.88
+Jun,CC600,Events,1226.96
+Jun,CC300,Recruitment,1438.30
+Jul,CC100,Salaries,41728.79
+Jul,CC100,Software,3478.79
+Jul,CC100,Audit fees,2440.53
+Jul,CC200,Salaries,38306.18
+Jul,CC200,Software,23486.49
+Jul,CC200,Hardware,5844.25
+Jul,CC200,Contractors,12821.96
+Jul,CC300,Salaries,53885.60
+Jul,CC300,Travel,2971.21
+Jul,CC300,Vehicle costs,7298.66
+Jul,CC400,Salaries,45590.66
+Jul,CC400,Telephony,4112.12
+Jul,CC400,Training,1464.13
+Jul,CC500,Materials,28108.08
+Jul,CC500,Contractors,38550.31
+Jul,CC500,Equipment hire,5316.79
+Jul,CC600,Salaries,21143.73
+Jul,CC600,Advertising,4072.28
+Jul,CC600,Events,1182.16
+Jul,CC300,Recruitment,1077.91
+Aug,CC100,Salaries,41657.69
+Aug,CC100,Software,3420.80
+Aug,CC100,Audit fees,2552.34
+Aug,CC200,Salaries,39124.27
+Aug,CC200,Software,24070.78
+Aug,CC200,Hardware,5994.18
+Aug,CC200,Contractors,12725.75
+Aug,CC300,Salaries,53687.22
+Aug,CC300,Travel,2971.67
+Aug,CC300,Vehicle costs,7394.14
+Aug,CC400,Salaries,47927.37
+Aug,CC400,Telephony,4114.68
+Aug,CC400,Training,1457.08
+Aug,CC500,Materials,29106.86
+Aug,CC500,Contractors,39747.28
+Aug,CC500,Equipment hire,5089.74
+Aug,CC600,Salaries,21054.40
+Aug,CC600,Advertising,4041.95
+Aug,CC600,Events,1202.02
+Aug,CC300,Recruitment,1582.80
+Sep,CC100,Salaries,42915.58
+Sep,CC100,Software,3541.20
+Sep,CC100,Audit fees,2464.17
+Sep,CC200,Salaries,37696.08
+Sep,CC200,Software,23638.14
+Sep,CC200,Hardware,6097.90
+Sep,CC200,Contractors,13075.52
+Sep,CC300,Salaries,55920.88
+Sep,CC300,Travel,2969.34
+Sep,CC300,Vehicle costs,7375.37
+Sep,CC400,Salaries,47878.46
+Sep,CC400,Telephony,4322.20
+Sep,CC400,Training,1531.74
+Sep,CC500,Materials,28860.46
+Sep,CC500,Contractors,40437.89
+Sep,CC500,Equipment hire,5274.84
+Sep,CC600,Salaries,20655.69
+Sep,CC600,Advertising,4164.40
+Sep,CC600,Events,1189.60
+Sep,CC300,Recruitment,823.18
